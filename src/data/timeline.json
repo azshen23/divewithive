@@ -1,6 +1,41 @@
 [
   {
     "date": "Nov 29, 2026",
+    "last_updated": "2026-11-29T22:23:31.689Z",
+    "tag": "Award",
+    "tagColor": "text-amber-400 bg-amber-400/10",
+    "title": "IVE Features in MAMA Awards 'Trophy Moment' Update",
+    "body": "The official MAMA Awards Twitter account shared a celebratory trophy moment update featuring IVE.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1y8j9qf/261129_mama_awards_official_twitter_update_with",
+    "videoUrl": "https://cdn.divewithive.com/file/divewithive-media/videos/2026-11-29/vid_1795991019904.mp4"
+  },
+  {
+    "date": "Nov 29, 2026",
+    "last_updated": "2026-11-29T22:23:31.689Z",
+    "tag": "Member",
+    "tagColor": "text-violet-400 bg-violet-400/10",
+    "title": "IVE Shares Official Twitter Update with Gaeul (261130)",
+    "body": "IVE's official Twitter account posted a new update featuring Gaeul at 'Unsaid Words'.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1y8hd1m/261130_ive_official_twitter_update_with_gaeul_at",
+    "images": [
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-11-29/img_1795991047089_1.webp",
+        "alt": "IVE Shares Official Twitter Update with Gaeul (261130)"
+      }
+    ]
+  },
+  {
+    "date": "Nov 29, 2026",
+    "last_updated": "2026-11-29T22:23:31.689Z",
+    "tag": "Member",
+    "tagColor": "text-violet-400 bg-violet-400/10",
+    "title": "IVE Shares '[IVE ON]' Behind-the-Scenes with Wonyoung x UGG",
+    "body": "IVE released a new '[IVE ON]' behind-the-scenes video featuring Wonyoung's collaboration with UGG.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1y8ffte/261129_ive_ive_on_jangwonyoung_x_ugg_behind",
+    "videoId": "DuyTqtUw0jI"
+  },
+  {
+    "date": "Nov 29, 2026",
     "last_updated": "2026-11-29T12:49:34.979Z",
     "tag": "Member",
     "tagColor": "text-violet-400 bg-violet-400/10",
@@ -1215,45 +1250,6 @@
       {
         "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-11-23/img_1795461244094_4.webp",
         "alt": "Wonyoung Features in Tommy Jeans 26 Winter Lookbook"
-      }
-    ]
-  },
-  {
-    "date": "Nov 23, 2026",
-    "last_updated": "2026-11-23T19:13:17.849Z",
-    "tag": "Member",
-    "tagColor": "text-violet-400 bg-violet-400/10",
-    "title": "Wonyoung Stars in Tommy Jeans 26 Winter CF",
-    "body": "Tommy Jeans has released a new 26 Winter commercial film featuring Wonyoung.",
-    "post_url": "https://www.reddit.com/r/ive/comments/1y3gz9j/261123_wonyoung_wonyoungs_tommy_jeans_for_winter",
-    "videoId": "k3Z7Fv1MGvI"
-  },
-  {
-    "date": "Nov 23, 2026",
-    "last_updated": "2026-11-23T19:13:17.849Z",
-    "tag": "Member",
-    "tagColor": "text-violet-400 bg-violet-400/10",
-    "title": "Gaeul Releases Cover of 'Bansanka' (orig. tuki.)",
-    "body": "Gaeul has shared a new vocal cover of tuki.'s 'Bansanka'.",
-    "post_url": "https://www.reddit.com/r/ive/comments/1y3gyxd/261123_gaeul_bansanka_orig_tuki",
-    "videoId": "QsqQRGR_bcQ"
-  },
-  {
-    "date": "Nov 23, 2026",
-    "last_updated": "2026-11-23T19:13:17.849Z",
-    "tag": "Member",
-    "tagColor": "text-violet-400 bg-violet-400/10",
-    "title": "Yujin Features in New NEPA Official Instagram Update",
-    "body": "NEPA shared a new official Instagram update featuring Yujin.",
-    "post_url": "https://www.reddit.com/r/ive/comments/1y3gxlr/261123_nepa_official_instagram_update_with_yujin",
-    "images": [
-      {
-        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-11-23/img_1795461249972_1.webp",
-        "alt": "Yujin Features in New NEPA Official Instagram Update"
-      },
-      {
-        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-11-23/img_1795461249812_2.webp",
-        "alt": "Yujin Features in New NEPA Official Instagram Update"
       }
     ]
   }
