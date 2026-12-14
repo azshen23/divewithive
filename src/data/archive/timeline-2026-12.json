@@ -2,6 +2,73 @@
   {
     "date": "Dec 8, 2026",
     "last_updated": "2026-12-08T09:10:46.780Z",
+    "tag": "Release",
+    "tagColor": "text-rose-400 bg-rose-400/10",
+    "title": "IVE Releases '[IVE ON]' Behind-the-Scenes for 'Renegade' Recording",
+    "body": "IVE shared a new '[IVE ON]' behind-the-scenes video showcasing the members recording 'Renegade'.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1yf3znp/261207_ive_ive_on_renegade_recording_behind",
+    "videoId": "mHjd3eN_fZs"
+  },
+  {
+    "date": "Dec 8, 2026",
+    "last_updated": "2026-12-08T09:10:46.780Z",
+    "tag": "Member",
+    "tagColor": "text-violet-400 bg-violet-400/10",
+    "title": "Rei Shares New Instagram Update (261207)",
+    "body": "Rei posted a new set of photos on her official Instagram account.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1yf2phn/261207_rei_instagram_update",
+    "images": [
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070915_1.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070901_2.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070905_3.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070912_4.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070898_5.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721074186_6.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070904_7.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721072369_8.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      },
+      {
+        "src": "https://cdn.divewithive.com/file/divewithive-media/images/2026-12-08/img_1796721070909_9.webp",
+        "alt": "Rei Shares New Instagram Update (261207)"
+      }
+    ]
+  },
+  {
+    "date": "Dec 8, 2026",
+    "last_updated": "2026-12-08T09:10:46.780Z",
+    "tag": "Member",
+    "tagColor": "text-violet-400 bg-violet-400/10",
+    "title": "Rei Shares New TikTok Update (261207)",
+    "body": "Rei uploaded a new festive TikTok video captioned 'your 🎄🎁'.",
+    "post_url": "https://www.reddit.com/r/ive/comments/1yf1p18/261207_rei_tiktok_update_your",
+    "videoUrl": "https://cdn.divewithive.com/file/divewithive-media/videos/2026-12-08/vid_1796721083625.mp4"
+  },
+  {
+    "date": "Dec 8, 2026",
+    "last_updated": "2026-12-08T09:10:46.780Z",
     "tag": "Member",
     "tagColor": "text-violet-400 bg-violet-400/10",
     "title": "IVE Official Twitter Shares New Update with Wonyoung at AAA",
